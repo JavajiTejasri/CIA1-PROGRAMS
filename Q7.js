@@ -1,0 +1,10 @@
+// Q7. Fetch User Phone Number
+
+fetch("https://jsonplaceholder.typicode.com/users/3")
+.then(response => response.json())
+.then(data => {
+    console.log(data.phone);
+})
+.catch(error => {
+    console.log(error);
+});
